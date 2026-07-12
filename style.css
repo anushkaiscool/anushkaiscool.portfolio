@@ -252,3 +252,63 @@ span {
     gap: 500px;
     min-height: 100vh;
 }
+
+.biostuff h1 {
+    font-size: 6rem;
+    font-weight: bold;
+    line-height: 1.3;
+    color: #e6c56a;
+}
+
+.biostuff p {
+    font-size: 2rem;
+    margin-top: 1rem;
+    color: #ffffff;
+}
+
+.biostuff a {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 1rem 2.5rem;
+    background-color: #4b7db7;
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 4rem;
+    transition: 0.3s ease;
+}
+
+
+.CAD {
+    background-image: url("c81b95660d2174852100813f70cfa29a\ \(1\).jpg");
+    color: #ffffff;
+    padding: 4rem 2rem;
+    text-align: left;
+    gap: 500px;
+    min-height: 100vh;
+}
+
+.CAD h1 {
+    font-size: 6rem;
+    font-weight: bold;
+    line-height: 1.3;
+    color: #e6c56a;
+}
+
+.CAD p {
+    font-size: 2rem;
+    margin-top: 1rem;
+    color: #ffffff;
+}
+
+.CAD a {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 1rem 2.5rem;
+    background-color: #4b7db7;
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 4rem;
+    transition: 0.3s ease;
+}
